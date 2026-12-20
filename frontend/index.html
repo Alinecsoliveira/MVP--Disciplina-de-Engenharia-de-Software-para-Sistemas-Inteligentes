@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Predição de Churn Bancário</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Predição de Churn Bancário</h1>
+
+    <p>
+        Preencha os dados do cliente para verificar
+        a previsão de permanência ou saída do banco.
+    </p>
+
+    <form id="predictForm">
+
+        <label for="CreditScore">Pontuação de Crédito</label>
+        <input
+            type="number"
+            id="CreditScore"
+            min="0"
+            required
+        >
+
+        <label for="Age">Idade</label>
+        <input
+            type="number"
+            id="Age"
+            min="0"
+            required
+        >
+
+        <label for="Tenure">Tempo de relacionamento (anos)</label>
+        <input
+            type="number"
+            id="Tenure"
+            min="0"
+            required
+        >
+
+        <label for="Balance">Saldo Bancário</label>
+        <input
+            type="number"
+            id="Balance"
+            min="0"
+            step="0.01"
+            required
+        >
+
+        <label for="NumOfProducts">Número de Produtos</label>
+        <input
+            type="number"
+            id="NumOfProducts"
+            min="1"
+            required
+        >
+
+        <label for="HasCrCard">Possui Cartão de Crédito?</label>
+        <select id="HasCrCard">
+            <option value="1">Sim</option>
+            <option value="0">Não</option>
+        </select>
+
+        <label for="IsActiveMember">Cliente Ativo?</label>
+        <select id="IsActiveMember">
+            <option value="1">Sim</option>
+            <option value="0">Não</option>
+        </select>
+
+        <label for="EstimatedSalary">Salário Estimado</label>
+        <input
+            type="number"
+            id="EstimatedSalary"
+            min="0"
+            step="0.01"
+            required
+        >
+
+        <label for="Geography">País</label>
+        <select id="Geography">
+            <option value="france">França</option>
+            <option value="germany">Alemanha</option>
+            <option value="spain">Espanha</option>
+        </select>
+
+        <label for="Gender">Gênero</label>
+        <select id="Gender">
+            <option value="male">Masculino</option>
+            <option value="female">Feminino</option>
+        </select>
+
+        <button type="submit">
+            Realizar Predição
+        </button>
+
+    </form>
+
+    <div id="resultado"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
