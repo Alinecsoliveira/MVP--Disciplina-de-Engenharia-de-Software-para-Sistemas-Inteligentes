@@ -5,7 +5,7 @@
 
 ---
 
-## 1. Definição do Problema
+## Definição do Problema
 
 Modelagem supervisionada para prever a evasão (*churn*) de clientes de uma instituição financeira. 
 
